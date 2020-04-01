@@ -1,1 +1,1 @@
-Welcome to the komla wiki!
+Komla is a modern take on forum application with user experience being the primary target.
