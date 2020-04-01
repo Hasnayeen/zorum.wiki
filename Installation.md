@@ -226,7 +226,6 @@ $ composer install
 $ cp .env.example .env
 $ php artisan key:generate
 $ php artisan storage:link
-$ php artisan passport:install
 $ php artisan migrate --seed
 $ npm install
 ```
@@ -243,14 +242,7 @@ $ make
 $ redis-server
 ```
 
-5 Run Laravel Echo Server
-
-``` bash
-$ npm install -g laravel-echo-server
-$ laravel-echo-server start
-```
-
-6 Run Queue worker
+5 Run Queue worker
 
 ``` bash
 $ php artisan queue:work redis --sleep=1 --tries=1
